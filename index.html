@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大小统一的竖向导航</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-decoration: none;
+            font-size: 18px;
+            color: #333;
+        }
+
+        body {
+            top: 500px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .yijihezi {
+            position: absolute;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .yijiliebiao>li {
+            background-color: #eee;
+            width: 120px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3px 0;
+            border-radius: 5px;
+            position: relative;
+
+        }
+
+        .yijiliebiao>li:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .erjiliebiao {
+            position: absolute;
+            left: 125px;
+
+            display: none;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .yijiliebiao>li:hover .erjiliebiao {
+            display: flex;
+        }
+
+        .erjiliebiao li {
+            background-color: #eee;
+            width: 120px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+
+        }
+
+        .erjiliebiao li:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+
+        .erjiliebiao li:hover a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                娱乐
+                <ul class="erjiliebiao">
+                    <li><a href="#">电影</a></li>
+                    <li><a href="#">音乐</a></li>
+                    <li><a href="#">游戏</a></li>
+                </ul>
+            </li>
+            <li>
+                科技
+                <ul class="erjiliebiao">
+                    <li><a href="#">数码</a></li>
+                    <li><a href="#">手机</a></li>
+                    <li><a href="#">电脑</a></li>
+                </ul>
+            </li>
+            <li>
+                美食
+                <ul class="erjiliebiao">
+                    <li><a href="#">中餐</a></li>
+                    <li><a href="#">西餐</a></li>
+                    <li><a href="#">甜点</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>
